@@ -1,0 +1,16 @@
+{
+  "name": "swiftpay-utils",
+  "version": "1.0.0",
+  "description": "SwiftPay utility library — migrate from JavaScript to TypeScript",
+  "main": "src/api.js",
+  "scripts": {
+    "start": "node src/api.js",
+    "start:ts": "ts-node src/api.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
